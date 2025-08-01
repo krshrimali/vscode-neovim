@@ -1,0 +1,459 @@
+[
+  {
+    "comment": "=== ADVANCED NEOVIM EVERYWHERE KEYMAPS ===",
+    "comment2": "Import these into your VSCode keybindings.json for complete Neovim experience"
+  },
+  {
+    "key": "ctrl+w h",
+    "command": "workbench.action.focusLeftGroup",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+w j",
+    "command": "workbench.action.focusBelowGroup",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+w k",
+    "command": "workbench.action.focusAboveGroup",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+w l",
+    "command": "workbench.action.focusRightGroup",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+w v",
+    "command": "workbench.action.splitEditor",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+w s",
+    "command": "workbench.action.splitEditorDown",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+w q",
+    "command": "workbench.action.closeActiveEditor",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+w o",
+    "command": "workbench.action.joinTwoGroups",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+w =",
+    "command": "workbench.action.evenEditorWidths",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "g g",
+    "command": "cursorTop",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "shift+g",
+    "command": "cursorBottom",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "0",
+    "command": "cursorHome",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "shift+4",
+    "command": "cursorEnd",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "shift+6",
+    "command": "cursorHome",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "w",
+    "command": "cursorWordRight",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "b",
+    "command": "cursorWordLeft",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "e",
+    "command": "cursorWordEndRight",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "ctrl+d",
+    "command": "cursorPageDown",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+u",
+    "command": "cursorPageUp",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+f",
+    "command": "cursorPageDown",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+b",
+    "command": "cursorPageUp",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "z z",
+    "command": "revealLine",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "z t",
+    "command": "revealLine",
+    "args": {
+      "lineNumber": "top"
+    },
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "z b",
+    "command": "revealLine",
+    "args": {
+      "lineNumber": "bottom"
+    },
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "shift+j",
+    "command": "editor.action.joinLines",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "shift+o",
+    "command": "editor.action.insertLineBefore",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "o",
+    "command": "editor.action.insertLineAfter",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+a",
+    "command": "cursorEndSelect",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+i",
+    "command": "cursorHomeSelect",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "u",
+    "command": "undo",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "ctrl+r",
+    "command": "redo",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "y y",
+    "command": "editor.action.clipboardCopyAction",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "d d",
+    "command": "editor.action.deleteLines",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "p",
+    "command": "editor.action.clipboardPasteAction",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+p",
+    "command": "editor.action.clipboardPasteAction",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "x",
+    "command": "deleteRight",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+x",
+    "command": "deleteLeft",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "r",
+    "command": "editor.action.changeAll",
+    "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+r",
+    "command": "editor.action.startFindReplaceAction",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "/",
+    "command": "actions.find",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+8",
+    "command": "editor.action.wordHighlight.next",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+3",
+    "command": "editor.action.wordHighlight.prev",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "n",
+    "command": "editor.action.nextMatchFindAction",
+    "when": "editorTextFocus && findInputFocussed"
+  },
+  {
+    "key": "shift+n",
+    "command": "editor.action.previousMatchFindAction",
+    "when": "editorTextFocus && findInputFocussed"
+  },
+  {
+    "key": ".",
+    "command": "editor.action.repeatLastAction",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+v",
+    "command": "editor.action.selectLine",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "ctrl+v",
+    "command": "editor.action.blockComment",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "g d",
+    "command": "editor.action.revealDefinition",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "g r",
+    "command": "editor.action.goToReferences",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "g i",
+    "command": "editor.action.goToImplementation",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "g t",
+    "command": "editor.action.goToTypeDefinition",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "g h",
+    "command": "editor.action.showHover",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "g f",
+    "command": "editor.action.formatDocument",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "g c",
+    "command": "editor.action.commentLine",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "g q",
+    "command": "editor.action.quickFix",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "ctrl+o",
+    "command": "workbench.action.navigateBack",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+i",
+    "command": "workbench.action.navigateForward",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+]",
+    "command": "editor.action.revealDefinition",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+t",
+    "command": "workbench.action.navigateBack",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "space b",
+    "command": "workbench.action.showAllEditors",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space shift+b",
+    "command": "workbench.action.closeOtherEditors",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space l",
+    "command": "workbench.action.files.showOpenedFileInNewWindow",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space shift+t",
+    "command": "workbench.action.terminal.new",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space shift+c",
+    "command": "workbench.action.chat.newChat",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space u",
+    "command": "workbench.action.reopenClosedEditor",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space shift+r",
+    "command": "workbench.action.reloadWindow",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space shift+p",
+    "command": "workbench.action.showCommands",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space shift+s",
+    "command": "workbench.action.files.saveAll",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space shift+q",
+    "command": "workbench.action.closeAllEditors",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space shift+w",
+    "command": "workbench.action.closeWindow",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space m",
+    "command": "bookmarks.toggle",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space shift+m",
+    "command": "bookmarks.list",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space j",
+    "command": "workbench.action.navigateToLastEditLocation",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space k",
+    "command": "workbench.action.navigateBack",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "space i",
+    "command": "workbench.action.toggleDevTools",
+    "when": "!editorTextFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+shift+h",
+    "command": "workbench.action.moveActiveEditorGroupLeft"
+  },
+  {
+    "key": "ctrl+shift+j",
+    "command": "workbench.action.moveActiveEditorGroupDown"
+  },
+  {
+    "key": "ctrl+shift+k",
+    "command": "workbench.action.moveActiveEditorGroupUp"
+  },
+  {
+    "key": "ctrl+shift+l",
+    "command": "workbench.action.moveActiveEditorGroupRight"
+  },
+  {
+    "key": "alt+h",
+    "command": "workbench.action.decreaseViewSize"
+  },
+  {
+    "key": "alt+l",
+    "command": "workbench.action.increaseViewSize"
+  },
+  {
+    "key": "alt+j",
+    "command": "workbench.action.decreaseViewHeight"
+  },
+  {
+    "key": "alt+k",
+    "command": "workbench.action.increaseViewHeight"
+  },
+  {
+    "key": "ctrl+alt+h",
+    "command": "workbench.action.terminal.resizePaneLeft",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "ctrl+alt+j",
+    "command": "workbench.action.terminal.resizePaneDown",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "ctrl+alt+k",
+    "command": "workbench.action.terminal.resizePaneUp",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "ctrl+alt+l",
+    "command": "workbench.action.terminal.resizePaneRight",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "ctrl+h",
+    "command": "workbench.action.terminal.focusPreviousPane",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "workbench.action.terminal.focusNextPane",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "ctrl+shift+t",
+    "command": "workbench.action.terminal.split",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "ctrl+shift+w",
+    "command": "workbench.action.terminal.kill",
+    "when": "terminalFocus"
+  }
+]
