@@ -1,0 +1,21 @@
+{
+  "typescript.preferences.includePackageJsonAutoImports": "auto",
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "files.exclude": {
+    "out": true,
+    "node_modules": true,
+    "*.vsix": false
+  },
+  "search.exclude": {
+    "out": true,
+    "node_modules": true
+  },
+  "recommendations": [
+    "ms-vscode.vscode-typescript-next"
+  ],
+  "neovimEverywhere.leaderKey": " ",
+  "neovimEverywhere.enableWindowNavigation": true,
+  "neovimEverywhere.enableListNavigation": true,
+  "neovimEverywhere.enableLeaderCommands": true
+}

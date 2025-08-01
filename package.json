@@ -1,0 +1,375 @@
+{
+  "name": "neovim-everywhere",
+  "displayName": "Neovim Everywhere",
+  "description": "Comprehensive Neovim keymaps for all VSCode/Cursor interfaces including chat, outline, search, and navigation",
+  "version": "1.0.0",
+  "publisher": "neovim-everywhere",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Keymaps",
+    "Other"
+  ],
+  "keywords": [
+    "neovim",
+    "vim",
+    "keybindings",
+    "navigation",
+    "cursor",
+    "leader"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "neovimEverywhere.focusLeft",
+        "title": "Focus Left Panel"
+      },
+      {
+        "command": "neovimEverywhere.focusDown",
+        "title": "Focus Down Panel"
+      },
+      {
+        "command": "neovimEverywhere.focusUp",
+        "title": "Focus Up Panel"
+      },
+      {
+        "command": "neovimEverywhere.focusRight",
+        "title": "Focus Right Panel"
+      },
+      {
+        "command": "neovimEverywhere.leaderCommand",
+        "title": "Leader Key Command"
+      },
+      {
+        "command": "neovimEverywhere.toggleOutline",
+        "title": "Toggle Outline"
+      },
+      {
+        "command": "neovimEverywhere.toggleExplorer",
+        "title": "Toggle Explorer"
+      },
+      {
+        "command": "neovimEverywhere.toggleTerminal",
+        "title": "Toggle Terminal"
+      },
+      {
+        "command": "neovimEverywhere.toggleChat",
+        "title": "Toggle Chat"
+      },
+      {
+        "command": "neovimEverywhere.searchFiles",
+        "title": "Search Files"
+      },
+      {
+        "command": "neovimEverywhere.searchInFiles",
+        "title": "Search in Files"
+      },
+      {
+        "command": "neovimEverywhere.quickOpen",
+        "title": "Quick Open"
+      },
+      {
+        "command": "neovimEverywhere.commandPalette",
+        "title": "Command Palette"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "neovimEverywhere.focusLeft",
+        "key": "ctrl+h",
+        "when": "!editorTextFocus"
+      },
+      {
+        "command": "neovimEverywhere.focusDown",
+        "key": "ctrl+j",
+        "when": "!editorTextFocus"
+      },
+      {
+        "command": "neovimEverywhere.focusUp",
+        "key": "ctrl+k",
+        "when": "!editorTextFocus"
+      },
+      {
+        "command": "neovimEverywhere.focusRight",
+        "key": "ctrl+l",
+        "when": "!editorTextFocus"
+      },
+      {
+        "command": "neovimEverywhere.leaderCommand",
+        "key": "space",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.navigateLeft",
+        "key": "ctrl+h"
+      },
+      {
+        "command": "workbench.action.navigateDown",
+        "key": "ctrl+j"
+      },
+      {
+        "command": "workbench.action.navigateUp",
+        "key": "ctrl+k"
+      },
+      {
+        "command": "workbench.action.navigateRight",
+        "key": "ctrl+l"
+      },
+      {
+        "command": "workbench.action.focusSideBar",
+        "key": "ctrl+h",
+        "when": "!sideBarFocus && !editorTextFocus"
+      },
+      {
+        "command": "workbench.action.focusActiveEditorGroup",
+        "key": "ctrl+l",
+        "when": "sideBarFocus"
+      },
+      {
+        "command": "workbench.action.focusPanel",
+        "key": "ctrl+j",
+        "when": "!panelFocus && !editorTextFocus"
+      },
+      {
+        "command": "workbench.action.focusActiveEditorGroup",
+        "key": "ctrl+k",
+        "when": "panelFocus"
+      },
+      {
+        "command": "list.focusUp",
+        "key": "k",
+        "when": "listFocus && !inputFocus"
+      },
+      {
+        "command": "list.focusDown",
+        "key": "j",
+        "when": "listFocus && !inputFocus"
+      },
+      {
+        "command": "list.select",
+        "key": "enter",
+        "when": "listFocus && !inputFocus"
+      },
+      {
+        "command": "list.collapse",
+        "key": "h",
+        "when": "listFocus && !inputFocus"
+      },
+      {
+        "command": "list.expand",
+        "key": "l",
+        "when": "listFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.quickOpen",
+        "key": "space f",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.findInFiles",
+        "key": "space s",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.showCommands",
+        "key": "space space",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.view.explorer",
+        "key": "space e",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "outline.focus",
+        "key": "space o",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.terminal.toggleTerminal",
+        "key": "space t",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.panel.chat.view.copilot.focus",
+        "key": "space c",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.closeActiveEditor",
+        "key": "space q",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.files.save",
+        "key": "space w",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.files.newUntitledFile",
+        "key": "space n",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.splitEditor",
+        "key": "space v",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.splitEditorDown",
+        "key": "space h",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.closePanel",
+        "key": "escape",
+        "when": "panelFocus"
+      },
+      {
+        "command": "workbench.action.closeSidebar",
+        "key": "escape",
+        "when": "sideBarFocus"
+      },
+      {
+        "command": "workbench.action.focusActiveEditorGroup",
+        "key": "escape",
+        "when": "!editorFocus"
+      },
+      {
+        "command": "search.action.focusNextSearchResult",
+        "key": "n",
+        "when": "hasSearchResult && searchViewletFocus"
+      },
+      {
+        "command": "search.action.focusPreviousSearchResult",
+        "key": "shift+n",
+        "when": "hasSearchResult && searchViewletFocus"
+      },
+      {
+        "command": "workbench.action.interactivePlayground.arrowUp",
+        "key": "k",
+        "when": "interactivePlaygroundFocus"
+      },
+      {
+        "command": "workbench.action.interactivePlayground.arrowDown",
+        "key": "j",
+        "when": "interactivePlaygroundFocus"
+      },
+      {
+        "command": "workbench.action.chat.clear",
+        "key": "space x",
+        "when": "chatInputHasFocus || chatViewHasFocus"
+      },
+      {
+        "command": "workbench.action.chat.newChat",
+        "key": "space n",
+        "when": "chatInputHasFocus || chatViewHasFocus"
+      },
+      {
+        "command": "workbench.action.previousEditor",
+        "key": "shift+h",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.nextEditor",
+        "key": "shift+l",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.moveEditorLeftInGroup",
+        "key": "space shift+h",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.moveEditorRightInGroup",
+        "key": "space shift+l",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.toggleZenMode",
+        "key": "space z",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.toggleFullScreen",
+        "key": "space shift+z",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.showAllSymbols",
+        "key": "space p",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.gotoSymbol",
+        "key": "space g",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "references-view.findReferences",
+        "key": "space r",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "editor.action.goToDeclaration",
+        "key": "space d",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.problems.focus",
+        "key": "space shift+e",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.output.toggleOutput",
+        "key": "space shift+o",
+        "when": "!editorTextFocus && !inputFocus"
+      },
+      {
+        "command": "workbench.action.toggleDevTools",
+        "key": "space shift+i",
+        "when": "!editorTextFocus && !inputFocus"
+      }
+    ],
+    "configuration": {
+      "title": "Neovim Everywhere",
+      "properties": {
+        "neovimEverywhere.leaderKey": {
+          "type": "string",
+          "default": " ",
+          "description": "Leader key for Neovim-style commands (space by default)"
+        },
+        "neovimEverywhere.enableWindowNavigation": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable Ctrl+hjkl for window navigation"
+        },
+        "neovimEverywhere.enableListNavigation": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable hjkl navigation in lists and trees"
+        },
+        "neovimEverywhere.enableLeaderCommands": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable leader key commands"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.74.0",
+    "@types/node": "16.x",
+    "typescript": "^4.9.4"
+  }
+}
